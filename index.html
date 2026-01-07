@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gaming Zone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+
+        .poster {
+            width: 340px;
+            background: rgba(0,0,0,0.75);
+            border-radius: 18px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 0 30px #00f7ff;
+        }
+
+        .poster h1 {
+            margin: 0;
+            color: #00f7ff;
+            font-size: 26px;
+            text-shadow: 0 0 12px #00f7ff;
+        }
+
+        .poster p {
+            font-size: 14px;
+            margin: 10px 0 15px;
+            opacity: 0.9;
+        }
+
+        .poster img {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 30px;
+            background: linear-gradient(45deg, #25D366, #1ebe5d);
+            color: #000;
+            font-weight: bold;
+            border-radius: 35px;
+            text-decoration: none;
+            box-shadow: 0 0 20px #25D366;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 35px #25D366;
+        }
+
+        .note {
+            margin-top: 12px;
+            font-size: 12px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="poster">
+    <h1>🔥 GAMING ZONE 🔥</h1>
+    <p>Free Fire • BGMI • PUBG Tournaments</p>
+
+    <img src="https://images.unsplash.com/photo-1605902711622-cfb43c44367f" alt="Gaming Poster">
+
+    <a class="btn" onclick="goWhatsApp()">Join on WhatsApp</a>
+
+    <div class="note">Click button to continue</div>
+</div>
+
+<script>
+function goWhatsApp() {
+    window.open(
+        "https://wa.me/916306934851?text=Hello%20I%20want%20to%20join%20gaming",
+        "_blank"
+    );
+}
+</script>
+
+</body>
+</html>
